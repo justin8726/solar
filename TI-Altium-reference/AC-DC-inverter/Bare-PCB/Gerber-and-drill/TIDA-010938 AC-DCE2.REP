@@ -1,0 +1,809 @@
+Error Report for  - Users\A0498176\AppData\Local\Temp\Qjz4195.tmp
+1/16/2025 2:12:34 PM
+
+Warning arcs were not exported.
+
+Net F\A\U\L\T\_O\C\_Boost2_Buff with allias 10 too long.
+Net F\A\U\L\T\_O\C\_S1 with allias 11 too long.
+Net F\A\U\L\T\_O\C\_S1_init with allias 12 too long.
+Net F\A\U\L\T\_O\C\_S2_init with allias 13 too long.
+Net F\A\U\L\T\_O\C\_S3 with allias 14 too long.
+Net F\A\U\L\T\_O\C\_S3_init with allias 15 too long.
+Net F\A\U\L\T\_O\C\_S4_init with allias 16 too long.
+Net F\A\U\L\T\_O\C\_S5 with allias 17 too long.
+Net F\A\U\L\T\_O\C\_S5_init with allias 18 too long.
+Net F\A\U\L\T\_O\C\_S6 with allias 19 too long.
+Net F\A\U\L\T\_O\C\_S6_init with allias 20 too long.
+Net F\A\U\L\T\_S2_init with allias 21 too long.
+Net F\A\U\L\T\_S4_init with allias 22 too long.
+Net SN_Relays_PreCharge with allias 23 too long.
+Net TEMP_Batt_H1_Buff with allias 24 too long.
+Net TEMP_Batt_H2_Buff with allias 25 too long.
+Net TEMP_Batt_L1_Buff with allias 26 too long.
+Net TEMP_Batt_L2_Buff with allias 27 too long.
+Net TEMP_Boost1_Buff with allias 28 too long.
+Net TEMP_Boost2_Buff with allias 29 too long.
+Net Enable_Buffer_ACDC with allias 3 too long.
+Net VS_DCDC_VDC_sense with allias 30 too long.
+Net Enable_Buffer_DCDC with allias 4 too long.
+Net F\A\U\L\T\_O\C\_Batt_H1_Buff with allias 5 too long.
+Net F\A\U\L\T\_O\C\_Batt_H2_Buff with allias 6 too long.
+Net F\A\U\L\T\_O\C\_Batt_L1_Buff with allias 7 too long.
+Net F\A\U\L\T\_O\C\_Batt_L2_Buff with allias 8 too long.
+Net F\A\U\L\T\_O\C\_Boost1_Buff with allias 9 too long.
+Warning pad shape change for R132-3 from  to rectangular 1.19mm,1.6mm
+Warning pad shape change for U10-32 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U16-10 from  to rectangular 1.05mm,0.6mm
+Warning pad shape change for U19-2 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for U19-5 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for J8-6 from  to rounded 1.02mm,1.02mm
+Warning pad shape change for U23-6 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-6 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U3-32 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U30-7 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U15-1 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U15-16 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U15-17 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U15-27 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U15-43 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-47 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-52 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U11-52 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U11-47 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-43 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-27 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U11-17 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U11-16 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U11-1 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U9-52 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U9-47 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-43 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-27 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U9-17 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U9-16 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U9-1 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U8-1 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U8-16 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U8-17 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U8-27 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U8-43 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-47 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-52 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U4-1 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U4-16 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U4-17 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U4-27 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U4-43 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-47 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-52 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U2-1 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U2-16 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U2-17 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U2-27 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U2-43 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-47 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-52 from  to rounded 0.665mm,0.665mm
+Warning pad shape change for U26-5 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U12-16 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U28-16 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U19-1 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for U5-16 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for D18-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for U25-5 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U23-12 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U23-13 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U23-16 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-12 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-13 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-16 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U19-6 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for U29-16 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for D17-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for C126-1 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for J8-1 from  to rounded 1.02mm,1.02mm
+Warning pad shape change for C124-1 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for C120-1 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for U5-1 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U7-5 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U6-5 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U2-51 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U12-1 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U14-5 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U13-5 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U9-51 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for C239-1 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for L13-2 from  to rounded 4mm,4mm
+Warning pad shape change for D16-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for C251-1 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for C252-1 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for C238-1 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for U18-4 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for C121-1 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for U15-44 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-44 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for C19-2 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for C40-1 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for U3-28 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-29 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for C20-1 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for D1-1 from  to rounded 2.16mm,2.16mm
+Warning pad shape change for U4-44 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-44 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for D7-1 from  to rounded 2.16mm,2.16mm
+Warning pad shape change for C240-1 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for U10-28 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-29 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for C65-1 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for C188-1 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for U11-44 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-44 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for F1-2 from  to rounded 3.25mm,3.25mm
+Warning pad shape change for F2-2 from  to rounded 3.25mm,3.25mm
+Warning pad shape change for U16-2 from  to rectangular 1.65mm,2.76mm
+Warning pad shape change for R122-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R108-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U9-15 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-14 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-13 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-12 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-11 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-10 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-9 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-8 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-7 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-6 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-5 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-4 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-3 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-2 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-2 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-3 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-4 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-5 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-6 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-7 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-8 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-9 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-10 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-11 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-12 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-13 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-14 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-15 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for C239-2 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for U26-3 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for L9-1 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for L5-1 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U10-1 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-2 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-5 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-8 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-9 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-10 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-11 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-12 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-13 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-14 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-15 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-16 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-17 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-18 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for C64-1 from  to rounded 1mm,1mm
+Warning pad shape change for U12-9 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for C251-2 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for C252-2 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for U16-3 from  to rectangular 1.05mm,0.6mm
+Warning pad shape change for U28-8 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U19-3 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for U19-7 from  to rounded 1mm,1mm
+Warning pad shape change for U27-2 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U21-11 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U32-4 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U5-9 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U29-8 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for C238-2 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for C126-2 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for U25-3 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for J8-7 from  to rounded 1.02mm,1.02mm
+Warning pad shape change for U20-4 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-11 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U23-8 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-8 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U3-1 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-2 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-5 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-8 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-9 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-10 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-11 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-12 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-13 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-14 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-15 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-16 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-17 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-18 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for C18-1 from  to rounded 1mm,1mm
+Warning pad shape change for Q1-4 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for Q1-7 from  to rectangular 0.45mm,0.3mm
+Warning pad shape change for U31-10 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-6 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U18-2 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for C124-2 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for C120-2 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for C121-2 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for U30-4 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U30-6 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U30-10 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U15-18 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-19 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-20 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-21 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-22 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-23 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-24 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-25 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-26 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-28 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-29 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-30 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-31 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-32 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-33 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-34 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-35 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-36 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-37 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-38 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-39 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-18 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-19 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-20 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-21 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-22 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-23 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-24 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-25 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-26 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-28 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-29 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-30 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-31 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-32 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-33 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-34 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-35 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-36 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-37 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-38 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-39 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U28-1 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-15 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-1 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-15 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U30-8 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-8 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U6-4 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U25-4 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U13-4 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U26-4 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U7-4 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U14-4 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U6-1 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U2-46 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U25-1 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U8-46 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U13-1 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U9-46 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U26-1 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U15-46 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U7-1 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U4-46 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U14-1 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U11-46 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U31-15 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-13 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-11 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for FB23-2 from  to rounded 0.4mm,0.4mm
+Warning pad shape change for FB23-1 from  to rounded 0.4mm,0.4mm
+Warning pad shape change for U30-15 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U30-16 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U30-17 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for FB18-2 from  to rounded 0.4mm,0.4mm
+Warning pad shape change for U2-45 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-45 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-45 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-45 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for R113-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U20-3 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-3 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-2 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-1 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-5 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U2-50 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for D4-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for U2-40 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-41 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U3-6 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-7 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for C18-2 from  to rounded 1mm,1mm
+Warning pad shape change for U3-33 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-34 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-4 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U4-51 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-50 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for D10-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for U4-40 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-41 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U19-4 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for U5-2 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-3 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-4 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-5 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-11 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-10 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for R118-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U20-5 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U8-51 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-45 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U8-50 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for D25-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for U8-40 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-41 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U27-5 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for R110-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U32-3 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U9-50 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for D26-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for U9-41 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-40 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U10-6 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-7 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for C64-2 from  to rounded 1mm,1mm
+Warning pad shape change for U10-33 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-34 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-4 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U11-51 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-50 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for D27-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for U11-41 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-40 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for R129-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U20-6 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U20-7 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for R124-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U20-2 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U20-1 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U12-5 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U12-4 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U12-3 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U12-2 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U32-5 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U12-11 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U12-10 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U27-1 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U15-51 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-45 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U15-50 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for D28-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for U15-40 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-41 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U32-6 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U32-7 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U27-3 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U16-8 from  to rectangular 1.05mm,0.6mm
+Warning pad shape change for Q1-3 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for U17-1 from rounded 0.6mm,1.45mm to rectangular 0.6mm,0.85mm
+Warning pad shape change for L13-1 from  to rounded 4mm,4mm
+Warning pad shape change for R132-1 from  to rectangular 1.19mm,1.6mm
+Warning pad shape change for U17-4 from rounded 0.6mm,1.45mm to rectangular 0.6mm,0.85mm
+Warning pad shape change for U18-1 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U32-8 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-4 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-4 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-3 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-6 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-7 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-2 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-1 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-5 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-6 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-7 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-10 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-10 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-9 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-8 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-9 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-8 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-12 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-12 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-13 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U21-14 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U30-9 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U29-2 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-2 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-4 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-4 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-6 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U30-1 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U29-6 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-10 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-10 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-12 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-14 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-12 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-14 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U30-11 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for FB18-1 from  to rounded 0.4mm,0.4mm
+Warning pad shape change for U31-9 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for L25-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U30-19 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U30-3 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U30-5 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for L25-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U30-18 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-1 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for Q2-2 from  to rounded 5.8mm,5.8mm
+Warning pad shape change for U17-8 from rounded 0.6mm,1.45mm to rectangular 0.6mm,0.85mm
+Warning pad shape change for U20-8 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U31-19 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-18 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for L31-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U31-5 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-3 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-2 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-20 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-17 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for L31-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for D1-2 from  to rounded 2.16mm,2.16mm
+Warning pad shape change for D4-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for D7-2 from  to rounded 2.16mm,2.16mm
+Warning pad shape change for D10-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for D16-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for D17-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for D18-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for D23-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for D23-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for D24-1 from  to rectangular 0.55mm,0.5mm
+Warning pad shape change for D24-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for D25-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for D26-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for D27-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for D28-2 from  to rounded 0.5mm,0.5mm
+Warning pad shape change for F1-1 from  to rounded 3.25mm,3.25mm
+Warning pad shape change for F2-1 from  to rounded 3.25mm,3.25mm
+Warning pad shape change for J8-2 from  to rounded 1.02mm,1.02mm
+Warning pad shape change for J8-3 from  to rounded 1.02mm,1.02mm
+Warning pad shape change for J8-4 from  to rounded 1.02mm,1.02mm
+Warning pad shape change for J8-5 from  to rounded 1.02mm,1.02mm
+Warning pad shape change for R316-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R312-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R325-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R321-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for L2-2 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U2-42 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for L3-2 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U4-42 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for L5-2 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U8-42 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for L6-2 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U9-42 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for L7-2 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U11-42 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for L9-2 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U15-42 from  to rounded 1.1mm,1.1mm
+Warning pad shape change for U18-3 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for L25-3 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R316-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for L25-4 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R312-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R325-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for L31-3 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for L31-4 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R321-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for Q2-1 from  to rounded 1.6mm,1.6mm
+Warning pad shape change for U17-6 from rounded 0.6mm,1.45mm to rectangular 0.6mm,0.85mm
+Warning pad shape change for Q2-3 from  to rounded 1.6mm,1.6mm
+Warning pad shape change for U32-1 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U32-2 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U5-7 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-6 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U3-3 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U12-7 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U12-6 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-12 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-13 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-14 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U5-15 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U8-49 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U27-6 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U10-3 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U30-2 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U12-12 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U12-13 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U12-14 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U12-15 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U15-49 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U27-4 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U16-6 from  to rectangular 1.05mm,0.6mm
+Warning pad shape change for U16-4 from  to rectangular 1.05mm,0.6mm
+Warning pad shape change for U16-7 from  to rectangular 1.05mm,0.6mm
+Warning pad shape change for U16-5 from  to rectangular 1.05mm,0.6mm
+Warning pad shape change for U16-9 from  to rectangular 1.05mm,0.6mm
+Warning pad shape change for U17-2 from rounded 0.6mm,1.45mm to rectangular 0.6mm,0.85mm
+Warning pad shape change for U17-5 from rounded 0.6mm,1.45mm to rectangular 0.6mm,0.85mm
+Warning pad shape change for U30-14 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U18-5 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for R109-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R108-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R110-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R109-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R112-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R111-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R112-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R113-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R117-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R116-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R118-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R117-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R123-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R122-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R124-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R123-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U31-7 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-14 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for R128-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R127-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R129-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R128-2 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R132-2 from  to rectangular 1.19mm,1.6mm
+Warning pad shape change for U17-3 from rounded 0.6mm,1.45mm to rectangular 0.6mm,0.85mm
+Warning pad shape change for U28-3 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-5 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-7 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-9 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U28-11 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U22-14 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U22-13 from  to rectangular 0.95mm,0.6mm
+Warning pad shape change for U28-13 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U23-7 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-7 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U29-13 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-11 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-9 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-7 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-5 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U29-3 from rounded 0.55mm,1.25mm to rectangular 0.55mm,0.7mm
+Warning pad shape change for U31-4 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U6-2 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U2-48 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U25-2 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U8-48 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U13-2 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U9-48 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U26-2 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U15-48 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U7-2 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U4-48 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U14-2 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U11-48 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for Q1-1 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for Q1-2 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for Q1-5 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for Q1-6 from  to rounded 0.3mm,0.3mm
+Warning pad shape change for Q1-8 from  to rounded 0.95mm,0.95mm
+Warning pad shape change for U5-8 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for C19-1 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for C40-2 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for U3-19 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-20 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-21 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-22 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-23 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-24 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-25 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-26 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-27 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-30 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-31 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-35 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U3-36 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for C20-2 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for U7-3 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for U6-3 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for L2-1 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for L3-1 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U8-2 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-3 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-4 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-5 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-6 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-7 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-8 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-9 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-10 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-11 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-12 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-13 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-14 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U8-15 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-18 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-19 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-20 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-21 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-22 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-23 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-24 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-25 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-26 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U4-28 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-29 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-30 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-31 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-32 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-33 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-34 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-35 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-36 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-37 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-38 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-39 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-18 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-19 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-20 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-21 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-22 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-23 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-24 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-25 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-26 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U2-28 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-29 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-30 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-31 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-32 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-33 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-34 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-35 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-36 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-37 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-38 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U2-39 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for C240-2 from  to rectangular 1.9mm,1.6mm
+Warning pad shape change for U10-19 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-20 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-21 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-22 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-23 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-24 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-25 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-26 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-27 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-30 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-31 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-35 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for U10-36 from  to rectangular 1.4mm,0.45mm
+Warning pad shape change for C65-2 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for U12-8 from  to rectangular 1.19mm,0.41mm
+Warning pad shape change for U14-3 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for C188-2 from  to rounded 0.75mm,0.75mm
+Warning pad shape change for L6-1 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U13-3 from  to rounded 0.6mm,0.6mm
+Warning pad shape change for L7-1 from  to rectangular 0.65mm,0.95mm
+Warning pad shape change for U15-2 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-3 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-4 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-5 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-6 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-7 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-8 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-9 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-10 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-11 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-12 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-13 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-14 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U15-15 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-39 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-38 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-37 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-36 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-35 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-34 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-33 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-32 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-31 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-30 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-29 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-28 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-26 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-25 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-24 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-23 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-22 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-21 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-20 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-19 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-18 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-39 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-38 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-37 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-36 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-35 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-34 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-33 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-32 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-31 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-30 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-29 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-28 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U9-26 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-25 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-24 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-23 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-22 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-21 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-20 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-19 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U9-18 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U11-15 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-14 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-13 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-12 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-11 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-10 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-9 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-8 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-7 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-6 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-5 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-4 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-3 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U11-2 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-2 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-3 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-4 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-5 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-6 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-7 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-8 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-9 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-10 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-11 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-12 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-13 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-14 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U4-15 from  to rectangular 0.7mm,0.45mm
+Warning pad shape change for U23-5 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-2 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-15 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-1 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-14 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-4 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-3 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-5 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U23-11 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-11 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U23-10 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-10 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U23-9 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U24-9 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U23-4 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U2-49 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U23-3 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U23-2 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U9-49 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U23-1 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U23-15 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U4-49 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for U23-14 from rounded 0.45mm,1.4mm to rectangular 0.45mm,0.95mm
+Warning pad shape change for U11-49 from  to rectangular 0.45mm,0.7mm
+Warning pad shape change for R116-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R127-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for R111-1 from  to rounded 0.9mm,0.9mm
+Warning pad shape change for U16-1 from  to rectangular 1.65mm,2.76mm
+Warning pad shape change for U30-12 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U30-13 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U30-20 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-16 from  to rectangular 1.5mm,0.6mm
+Warning pad shape change for U31-12 from  to rectangular 1.5mm,0.6mm

@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\A0498176\Desktop\GI_SVN\01-TIDA\TIDA-010938 Single Phase String Inverter with PCS for ESS\Design Update\BoardE2\TIDA-010938DCACE2_2\TIDA-010938 AC-DC.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=tida-010938 ac-dce2-roundholes.txt|DrillLayers=gtl,g1,g2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=tida-010938 ac-dce2-slotholes.txt|DrillLayers=gtl,g1,g2,gbl

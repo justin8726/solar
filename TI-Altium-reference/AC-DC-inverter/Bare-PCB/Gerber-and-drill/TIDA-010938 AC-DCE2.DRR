@@ -1,0 +1,42 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: TIDA-010938 AC-DC.PcbDoc   1/16/2025  2:12:32 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : TIDA-010938 AC-DCE2-RoundHoles.TXT
+ASCII SlotHoles File : TIDA-010938 AC-DCE2-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.2mm (8mil)                                              Round             2         PTH        1.10mm (0.04inch)
+T2      0.254mm (10mil)                                           Round             2293      PTH        5877.29mm (231.39inch)
+T3      0.6mm (24mil)                                             Slot              2         PTH        11.72mm (0.46inch)
+T4      0.74mm (29mil)                                            Round             48        PTH        82.42mm (3.24inch)
+T5      0.75mm (30mil)                                            Round             2         PTH        2.54mm (0.10inch)
+T6      0.8mm (31mil)                                             Round             6         PTH        291.00mm (11.46inch)
+T7      0.8mm (31mil)                                             Slot              1         PTH        2.70mm (0.11inch)
+T8      0.84mm (33mil)                                            Round             2         PTH        58.10mm (2.29inch)
+T9      0.85mm (33mil)                                            Round             6         PTH        229.50mm (9.04inch)
+T10     0.9mm (35mil)                                             Round             6         PTH        292.14mm (11.50inch)
+T11     1mm (39mil)                                               Round             36        PTH        743.68mm (29.28inch)
+T12     1.016mm (40mil)                                           Round             9         PTH        622.02mm (24.49inch)
+T13     1.15mm (45mil)                                            Round             26        PTH        362.40mm (14.27inch)
+T14     1.2mm (47mil)                                             Round             24        PTH        301.09mm (11.85inch)
+T15     1.3mm (51mil)                                             Round             4         PTH        46.06mm (1.81inch)
+T16     1.4mm (55mil)                                             Round             4         PTH        72.09mm (2.84inch)
+T17     1.5mm (59mil)                                             Round             25        PTH        321.72mm (12.67inch)
+T18     1.6mm (63mil)                                             Round             1         PTH        0.00mm (0.00inch)
+T19     1.85mm (73mil)                                            Round             16        PTH        379.75mm (14.95inch)
+T20     2mm (79mil)                                               Round             8         PTH        201.11mm (7.92inch)
+T21     2.2mm (87mil)                                             Round             6         PTH        151.51mm (5.96inch)
+T22     3.2mm (126mil)                                            Round             4         PTH        57.61mm (2.27inch)
+T23     0.75mm (30mil)                                            Round             1         NPTH       0.00mm (0.00inch)
+T24     1.02mm (40mil)                                            Round             7         NPTH       15.24mm (0.60inch)
+T25     1.27mm (50mil)                                            Round             2         NPTH       53.42mm (2.10inch)
+T26     2.5mm (98mil)                                             Slot              4         NPTH       302.13mm (11.90inch)
+T27     3.3mm (130mil)                                            Round             2         NPTH       17.30mm (0.68inch)
+T28     4.4mm (173mil)                                            Round             9         NPTH       1087.25mm (42.81inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              2556
+
+Total Processing Time (hh:mm:ss) : 00:00:00
